@@ -1,0 +1,3 @@
+## 2026-05-24 - Page Load Optimization for Awesome Hacking
+**Learning:** Replacing standard Markdown image syntax with HTML `<img>` tags allows for critical performance optimizations like `fetchpriority="high"` (LCP) and explicit dimensions (preventing CLS) that are not natively supported in standard Markdown. Additionally, resolving legacy GitHub 301 redirects minimizes network round-trips during user navigation.
+**Action:** Use HTML `<img>` tags for above-the-fold assets in READMEs to control loading priority and layout stability. Periodically audit resource lists for permanent redirects to maintain optimal navigation speed.
