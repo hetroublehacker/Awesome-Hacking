@@ -1,4 +1,5 @@
-![Awesome Hacking](awesome_hacking.jpg)
+<!-- Optimized for Largest Contentful Paint (LCP) and Cumulative Layout Shift (CLS) -->
+<img src="awesome_hacking.jpg" alt="Awesome Hacking" width="1775" height="726" fetchpriority="high">
 
 # [Awesome Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) [![Tweet](https://img.shields.io/twitter/url/http/shields.io.svg?style=social)](https://twitter.com/intent/tweet?text=Awesome%20Hacking%20-%20a%20collection%20of%20awesome%20lists%20for%20hackers%20and%20pentesters%20by%20@HackwithGithub&url=https://github.com/Hack-with-Github/Awesome-Hacking&hashtags=security,hacking)
 
