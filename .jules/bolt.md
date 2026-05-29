@@ -1,0 +1,3 @@
+## 2026-05-29 - [Optimizing Hero Images for LCP/CLS]
+**Learning:** Standard Markdown image syntax lacks support for essential performance attributes like `width`, `height`, and `fetchpriority`. This causes Cumulative Layout Shift (CLS) as the browser cannot reserve space for the image, and delays Largest Contentful Paint (LCP) as the browser treats all images with equal priority by default.
+**Action:** Replace hero images in Markdown with HTML `<img>` tags. Explicitly set `width` and `height` to prevent CLS, and use `fetchpriority="high"` for critical above-the-fold assets to improve LCP. Add an HTML comment to explain the performance rationale to reviewers.
