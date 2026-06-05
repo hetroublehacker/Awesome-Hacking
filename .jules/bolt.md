@@ -1,0 +1,3 @@
+## 2026-06-05 - [Optimizing LCP and CLS for Hero Image]
+**Learning:** In Markdown-heavy repositories, the hero image is often the Largest Contentful Paint (LCP) element. Using standard Markdown syntax `![alt](src)` lacks explicit dimensions and fetch priority, leading to layout shifts and slower discovery by the browser's preload scanner.
+**Action:** Replace hero image Markdown with HTML `<img>` tags. Adding `width` and `height` eliminates Cumulative Layout Shift (CLS) by reserving space during rendering. Adding `fetchpriority="high"` signals the browser to prioritize this critical asset, improving LCP.
