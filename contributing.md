@@ -21,11 +21,11 @@ This resource was made by the developers and hackers alike! We appreciate and re
 
 ## Contributors
 
-- [Chandrapal](https://github.com/Chan9390)
-- [Madhu Akula](https://www.github.com/madhuakula)
+- Chandrapal
+- [Madhu Akula](https://github.com/madhuakula)
 - [Derick Thomson](https://www.facebook.com/derick.thomson) (Image)
 - [Aleksandar Todorović](https://github.com/aleksandar-todorovic)
 - [Sobolev Nikita](https://github.com/sobolevn)
-- [Serhii Pronin](https://github.com/re-pronin)
+- [Serhii Pronin](https://github.com/sergey-pronin)
 - [ReadmeCritic](https://github.com/ReadmeCritic)
 - [Yakup Ateş](https://github.com/y-ates)
