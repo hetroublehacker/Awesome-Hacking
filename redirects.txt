@@ -1,0 +1,74 @@
+https://github.com/Hack-with-Github/Awesome-Hacking OK
+https://img.shields.io/twitter/url/http/shields.io.svg?style=social location: /twitter/url.svg?style=social&url=http%3A%2F%2Fshields.io
+https://github.com/ashishb/android-security-awesome OK
+https://github.com/paragonie/awesome-appsec OK
+https://github.com/djadmin/awesome-bug-bounty OK
+https://github.com/apsdehal/awesome-ctf OK
+https://github.com/joe-shenouda/awesome-cyber-skills OK
+https://github.com/devsecops/awesome-devsecops OK
+https://github.com/FabioBaroni/awesome-exploit-development OK
+https://github.com/secfigo/Awesome-Fuzzing OK
+https://github.com/carpedm20/awesome-hacking OK
+https://github.com/vitalysim/Awesome-Hacking-Resources OK
+https://github.com/paralax/awesome-honeypots OK
+https://github.com/meirwah/awesome-incident-response OK
+https://github.com/hslatman/awesome-industrial-control-system-security OK
+https://github.com/onlurking/awesome-infosec OK
+https://github.com/nebgnahz/awesome-iot-hacks OK
+https://github.com/rshipp/awesome-malware-analysis OK
+https://github.com/jivoi/awesome-osint OK
+https://github.com/ashishb/osx-and-ios-security-awesome OK
+https://github.com/caesar0301/awesome-pcaptools OK
+https://github.com/enaqx/awesome-pentest OK
+https://github.com/ziadoz/awesome-php#security OK
+https://github.com/yeyintminthuhtut/Awesome-Red-Teaming OK
+https://github.com/fdivrp/awesome-reversing location: https://github.com/tylerha97/awesome-reversing
+https://github.com/PaulSec/awesome-sec-talks OK
+https://github.com/danielmiessler/SecLists OK
+https://github.com/sbilly/awesome-security OK
+https://github.com/puresec/awesome-serverless-security/ OK
+https://github.com/v2-dev/awesome-social-engineering location: https://github.com/giuliacassara/awesome-social-engineering
+https://github.com/mre/awesome-static-analysis location: https://github.com/analysis-tools-dev/static-analysis
+https://github.com/hslatman/awesome-threat-intelligence OK
+https://github.com/jaredthecoder/awesome-vehicle-security OK
+https://github.com/re-pronin/awesome-vulnerability-research location: https://github.com/sergey-pronin/Awesome-Vulnerability-Research
+https://github.com/infoslack/awesome-web-hacking OK
+https://github.com/yeyintminthuhtut/Awesome-Advanced-Windows-Exploitation-References OK
+https://github.com/0x90/wifi-arsenal OK
+https://github.com/InQuest/awesome-yara OK
+https://github.com/sundowndev/hacker-roadmap OK
+https://github.com/yenchenlin/awesome-adversarial-machine-learning OK
+https://github.com/RandomAdversary/Awesome-AI-Security location: https://github.com/DeepSpaceHarbor/Awesome-AI-Security
+https://github.com/shieldfy/API-Security-Checklist OK
+https://github.com/kbandla/APTnotes OK
+https://github.com/ngalongc/bug-bounty-reference OK
+https://github.com/sobolevn/awesome-cryptography OK
+https://github.com/SandySekharan/CTF-tool OK
+https://github.com/qazbnm456/awesome-cve-poc OK
+https://github.com/clong/DetectionLab OK
+https://github.com/Cugu/awesome-forensics OK
+https://github.com/EbookFoundation/free-programming-books OK
+https://github.com/bt3gl/My-Gray-Hacker-Resources OK
+https://github.com/Hacker0x01/hacker101 OK
+https://github.com/gradiuscypher/infosec_getting_started OK
+https://github.com/rmusser01/Infosec_Reference OK
+https://github.com/sroberts/awesome-iocs OK
+https://github.com/xairy/linux-kernel-exploitation OK
+https://github.com/meitar/awesome-lockpicking location: https://github.com/fabacab/awesome-lockpicking
+https://github.com/jivoi/awesome-ml-for-cybersecurity OK
+https://github.com/seifreed/malware-scripts OK
+https://github.com/foospidy/payloads OK
+https://github.com/swisskyrepo/PayloadsAllTheThings OK
+https://github.com/coreb1t/awesome-pentest-cheat-sheets OK
+https://github.com/nixawk/pentest-wiki OK
+https://github.com/berzerk0/Probable-Wordlists OK
+https://github.com/FuzzySecurity/Resource-List OK
+https://github.com/onethawt/reverseengineering-reading-list OK
+https://github.com/cn0xroot/RFSec-ToolKit OK
+https://github.com/andrewjkerr/security-cheatsheets OK
+https://github.com/zbetcheckin/Security_list OK
+https://github.com/alebcay/awesome-shell OK
+https://github.com/Cyb3rWard0g/ThreatHunter-Playbook location: https://github.com/OTRF/ThreatHunter-Playbook
+https://github.com/qazbnm456/awesome-web-security OK
+https://twitter.com/HackwithGithub OK
+https://www.facebook.com/HackwithGithub location: https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FHackwithGithub
